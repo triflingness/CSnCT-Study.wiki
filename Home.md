@@ -1,4 +1,4 @@
-# Sally👾
+# Team: Sally👾
 |이름|아이디|담당|
 |-|-|:-:|
 |김은지|[@gogodit](https://github.com/gogodit)|Data Structure, Linux, Computer Architecture|
