@@ -1,21 +1,23 @@
 # Sally👾
-|이름|아이디|
-|------|---|
-|김은지|[@gogodit](https://github.com/gogodit)|
-|김지언|[@rlajiun](https://github.com/rlajiun)|
-|김효빈|[@kimyovin](https://github.com/kimyovin)|
+|이름|아이디|담당|
+|-|-|:-:|
+|김은지|[@gogodit](https://github.com/gogodit)|Data Structure, Linux, Computer Architecture|
+|김지언|[@rlajiun](https://github.com/rlajiun)|Database, Design Pattern, IT Common Sense|
+|김효빈|[@kimyovin](https://github.com/kimyovin)|Network, OS, Algorithm|
 
 # ✍️스터디 방법
+* 다음 CT 담당자가 문제를 선정하여 전날 자정까지 daily report wiki 작성
 ## 🖋CS Study
 * 요일: 목, 일
 * 쪽지 시험: 한명당 5문제씩 캡쳐해서 사진 형식으로 게시판에 올리기(자신이 중요하다고 생각되는 개념)
 * 내용: 쪽지 시험 후, 이론
-  - (추후 결정하고 작성 예정)
+  - 학습한 CS는 마크다운으로 정리해서 당일 오후 2시까지 PR을 생성
+  - 오후 2시부터 학습내용 공유 - 자신이 이해한 내용을 가르치듯이 설명
 
 ## 👩‍💻CT Study
 * 요일: 월~금
 * 문제 정하기: Rotation(지언, 효빈, 은지 순)
-  - 전날 오후 11:00까지 url 톡게시판에 올리기
+  - 전날 오후 11:00까지 URL 톡게시판에 올리기
 * 내용: 하루에 1문제 풀기
   - 푸는 시간 재기 (1시간)
   - 성공 시, 디코에 깃 주소 올리기
@@ -25,9 +27,9 @@
 
 # 📖오늘의 공부
 ### 📆2021/04
-|날짜|주제|
-|------|---|
-|[04-12-MON](https://github.com/triflingness/CSnCT-Study/wiki/04-12-MON-Study)|[CT-피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|
-|04-13-TUE|CT-(문제 이름)|
-|04-14-WED|CT-(문제 이름)|
-
+|날짜|CT문제|CS주제
+|-|-|:-:|
+|[04-12-MON](https://github.com/triflingness/CSnCT-Study/wiki/04-12-MON-Study)|[피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|-|
+|04-13-TUE|(문제 이름)|-|
+|04-14-WED|(문제 이름)|-|
+|04-15-THU|(문제 이름)|Network, Database, Data Structure|
