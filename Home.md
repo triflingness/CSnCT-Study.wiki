@@ -2,9 +2,9 @@
 ## 팀원 소개
 |이름|아이디|
 |------|---|
-|김은지|@gogodit|
-|김지언|@rlajiun|
-|김효빈|@kimyovin|
+|김은지|[@gogodit](https://github.com/gogodit)|
+|김지언|[@rlajiun](https://github.com/rlajiun)|
+|김효빈|[@kimyovin](https://github.com/kimyovin)|
 
 ## 스터디 방법
 [CS Study]
