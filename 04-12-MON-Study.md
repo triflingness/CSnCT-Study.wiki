@@ -6,6 +6,6 @@
 ](https://programmers.co.kr/learn/courses/30/lessons/12945)
 |이름|확인 여부|
 |---|---|
-|김은지|[O](http://github.com/gogodit)|<!--/X (default: X) - 링크로 자신의 코드 깃 url 걸어놓기!! -->
-|김지언|[X]|
-|김효빈|[X]|
+|김은지|O|
+|김지언|X|
+|김효빈|X|
