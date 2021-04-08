@@ -6,6 +6,6 @@
 ](https://programmers.co.kr/learn/courses/30/lessons/12945)
 |이름|확인 여부|
 |---|---|
-|김은지|O|
+|김은지|X|
 |김지언|X|
 |김효빈|X|
