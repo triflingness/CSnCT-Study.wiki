@@ -29,7 +29,7 @@
 ### 📆2021/04
 |날짜|CT문제|CS주제
 |-|-|:-:|
-|[04-12-MON](hh)|[피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|-|
+|[04-12-MON](04-12-MON)|[피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|-|
 |04-13-TUE|(문제 이름)|-|
 |04-14-WED|(문제 이름)|-|
 |04-15-THU|(문제 이름)|Network, Database, Data Structure|
