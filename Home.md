@@ -28,7 +28,7 @@
 ### 📆2021/04
 |날짜|주제|
 |------|---|
-||CT-(문제 이름)|
+|[04-12-MON](https://github.com/triflingness/CSnCT-Study/wiki/-04-12-MON-Study)|CT-(문제 이름)|
 |04-13-TUE|CT-(문제 이름)|
 |04-14-WED|CT-(문제 이름)|
 
