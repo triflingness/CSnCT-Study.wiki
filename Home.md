@@ -12,7 +12,7 @@
 * 내용: 쪽지 시험 후, 이론
   - (추후 결정하고 작성 예정)
 
-## CT Study
+## 👩‍💻CT Study
 * 요일: 월~금
 * 문제 정하기: Rotation(지언, 효빈, 은지 순)
   - 전날 오후 11:00까지 url 톡게시판에 올리기
@@ -27,7 +27,7 @@
 ### 📆2021/04
 |날짜|주제|
 |------|---|
-|[04-12-MON](https://github.com/triflingness/CSnCT-Study/wiki/04-12-MON-Study)|CT-(문제 이름)|
+|[04-12-MON](https://github.com/triflingness/CSnCT-Study/wiki/04-12-MON-Study)|[CT-피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|
 |04-13-TUE|CT-(문제 이름)|
 |04-14-WED|CT-(문제 이름)|
 
