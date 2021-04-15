@@ -27,6 +27,7 @@
 
 # 📖오늘의 공부
 ### 📆2021/04
+**3주차**
 |날짜|CT문제|CS주제
 |-|-|:-:|
 |[04-12-MON](04-12-MON)|[피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|-|
