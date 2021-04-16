@@ -27,13 +27,26 @@
 
 # 📖오늘의 공부
 ### 📆2021/04
+<br/>
+
+**4주차**
+|날짜|CT문제|CS주제
+|-|:-:|:-:|
+|[04-24-SAT](04-24-SAT)|-|-|
+|[04-23-FRI](04-23-FRI)||-|
+|[04-22-THU](04-22-THU)|||
+|[04-21-WED](04-21-WED)||-|
+|[04-20-TUE](04-20-TUE)|[올바른 괄호](https://programmers.co.kr/learn/courses/30/lessons/12909)|-|
+|[04-19-MON](04-19-MON)||-|
+|[04-18-SUN](04-18-SUN)|-|-|
+<br/>
+
 **3주차**
 |날짜|CT문제|CS주제
-|-|-|:-:|
-|[04-12-MON](04-12-MON)|[피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|-|
-|[04-13-TUE](04-13-TUE)|[위장](https://programmers.co.kr/learn/courses/30/lessons/42578)|-|
-|[04-14-WED](04-14-WED)|[가장 큰 수](https://programmers.co.kr/learn/courses/30/lessons/42746)|-|
-|[04-15-THU](04-15-THU)|[카펫](https://programmers.co.kr/learn/courses/30/lessons/42842)|OSI 7 layer, Data Modeling, 순환 알고리즘|
+|-|:-:|:-:|
+|[04-17-SAT](04-17-SAT)|-|-|
 |[04-16-FRI](04-16-FRI)|[H-Index](https://programmers.co.kr/learn/courses/30/lessons/42747)|-|
-|[04-17-SAT](04-17-SAT)||-|
-|[04-18-SUN](04-18-SUN)|[올바른 괄호](https://programmers.co.kr/learn/courses/30/lessons/12909)|-|
+|[04-15-THU](04-15-THU)|[카펫](https://programmers.co.kr/learn/courses/30/lessons/42842)|OSI 7 layer, Data Modeling, 순환 알고리즘|
+|[04-14-WED](04-14-WED)|[가장 큰 수](https://programmers.co.kr/learn/courses/30/lessons/42746)|-|
+|[04-13-TUE](04-13-TUE)|[위장](https://programmers.co.kr/learn/courses/30/lessons/42578)|-|
+|[04-12-MON](04-12-MON)|[피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|-|
