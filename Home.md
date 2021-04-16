@@ -32,7 +32,7 @@
 |-|:-:|:-:|
 |[04-24-SAT](04-24-SAT)|-|-|
 |[04-23-FRI](04-23-FRI)|[올바른 괄호](https://programmers.co.kr/learn/courses/30/lessons/12909)|-|
-|[04-22-THU](04-22-THU)|||
+|[04-22-THU](04-22-THU)||생성 패턴|
 |[04-21-WED](04-21-WED)||-|
 |[04-20-TUE](04-20-TUE)|[다리를 지나는 트럭](https://programmers.co.kr/learn/courses/30/lessons/42583)|-|
 |[04-19-MON](04-19-MON)||-|
