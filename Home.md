@@ -36,7 +36,7 @@
 |[04-23-FRI](04-23-FRI)||-|
 |[04-22-THU](04-22-THU)|||
 |[04-21-WED](04-21-WED)||-|
-|[04-20-TUE](04-20-TUE)|[올바른 괄호](https://programmers.co.kr/learn/courses/30/lessons/12909)|-|
+|[04-20-TUE](04-20-TUE)|[다리를 지나는 트럭](https://programmers.co.kr/learn/courses/30/lessons/42583)|-|
 |[04-19-MON](04-19-MON)||-|
 |[04-18-SUN](04-18-SUN)|-|-|
 <br/>
