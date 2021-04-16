@@ -30,7 +30,7 @@
 **4주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[04-24-SAT](04-24-SAT)|-|-|
+|04-24-SAT|-|-|
 |[04-23-FRI](04-23-FRI)|[올바른 괄호](https://programmers.co.kr/learn/courses/30/lessons/12909)|-|
 |[04-22-THU](04-22-THU)||생성 패턴|
 |[04-21-WED](04-21-WED)||-|
@@ -42,7 +42,7 @@
 **3주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[04-17-SAT](04-17-SAT)|-|-|
+|04-17-SAT|-|-|
 |[04-16-FRI](04-16-FRI)|[H-Index](https://programmers.co.kr/learn/courses/30/lessons/42747)|-|
 |[04-15-THU](04-15-THU)|[카펫](https://programmers.co.kr/learn/courses/30/lessons/42842)|OSI 7 layer, Data Modeling, 순환 알고리즘|
 |[04-14-WED](04-14-WED)|[가장 큰 수](https://programmers.co.kr/learn/courses/30/lessons/42746)|-|
