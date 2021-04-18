@@ -9,7 +9,7 @@
 * 다음 CT 담당자가 문제를 선정하여 전날 자정까지 daily report wiki 작성
 ## 🖋CS Study
 * 요일: 목, 일
-* 쪽지 시험: 한명당  최대 5문제씩 캡쳐해서 사진 형식으로 게시판에 올리기(자신이 중요하다고 생각되는 개념)
+* 쪽지 시험: 한명당  최대 5문제씩 daily report wiki에 올리기(자신이 중요하다고 생각되는 개념)
 * 내용: 쪽지 시험 후, 이론
   - 학습한 CS는 마크다운으로 정리해서 당일 오후 2시까지 PR을 생성
   - 오후 2시부터 학습내용 공유 - 자신이 이해한 내용을 가르치듯이 설명
@@ -17,7 +17,7 @@
 ## 👩‍💻CT Study
 * 요일: 월~금
 * 문제 정하기: Rotation(지언, 효빈, 은지 순)
-  - 전날 오후 11:00까지 URL 톡게시판에 올리기
+  - 전날 오후 11:00까지 깃 wiki에 올리기
 * 내용: 하루에 1문제 풀기
   - 푸는 시간 재기 (최대 1시간)
   - 성공 시, 깃 주소 올리기
@@ -34,7 +34,7 @@
 |[04-22-THU](04-22-THU)||생성 패턴|
 |[04-21-WED](04-21-WED)||-|
 |[04-20-TUE](04-20-TUE)|[다리를 지나는 트럭](https://programmers.co.kr/learn/courses/30/lessons/42583)|-|
-|[04-19-MON](04-19-MON)||[더 맵게](https://programmers.co.kr/learn/courses/30/lessons/42626)|
+|[04-19-MON](04-19-MON)|[더 맵게](https://programmers.co.kr/learn/courses/30/lessons/42626)|-|
 |[04-18-SUN](04-18-SUN)|-|TCP vs UDP, 디자인 패턴의 개념 및 종류, Linear List|
 <br/>
 
