@@ -34,7 +34,7 @@
 |[04-22-THU](04-22-THU)||생성 패턴|
 |[04-21-WED](04-21-WED)||-|
 |[04-20-TUE](04-20-TUE)|[다리를 지나는 트럭](https://programmers.co.kr/learn/courses/30/lessons/42583)|-|
-|[04-19-MON](04-19-MON)|[더 맵게](https://programmers.co.kr/learn/courses/30/lessons/42626)|-|
+|[04-19-MON](04-19-MON)|[전화번호 목록](https://programmers.co.kr/learn/courses/30/lessons/42577)|-|
 |[04-18-SUN](04-18-SUN)|-|TCP vs UDP, 디자인 패턴의 개념 및 종류, Linear List|
 <br/>
 
