@@ -35,7 +35,7 @@
 |[04-21-WED](04-21-WED)||-|
 |[04-20-TUE](04-20-TUE)|[다리를 지나는 트럭](https://programmers.co.kr/learn/courses/30/lessons/42583)|-|
 |[04-19-MON](04-19-MON)||-|
-|[04-18-SUN](04-18-SUN)|-|TCP vs UDP, 디자인 패턴의 개념 및 종류, List|
+|[04-18-SUN](04-18-SUN)|-|TCP vs UDP, 디자인 패턴의 개념 및 종류, Linear List|
 <br/>
 
 **3주차**
