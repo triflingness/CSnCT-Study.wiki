@@ -33,7 +33,7 @@
 |[04-30-FRI](04-30-FRI)|-|-|
 |[04-29-THU](04-29-THU)|-|-|
 |[04-28-WED](04-28-WED)|-|-|
-|[04-27-TUE](04-27-TUE)|[구명보트](https://programmers.co.kr/learn/courses/30/lessons/42885)|컴퓨터 구조의 기초|
+|[04-27-TUE](04-27-TUE)|[구명보트](https://programmers.co.kr/learn/courses/30/lessons/42885)|Process vs Thread, 컴퓨터 구조의 기초|
 |[04-26-MON](04-26-MON)|[프린터](https://programmers.co.kr/learn/courses/30/lessons/42587)|-|
 <br/>
 
