@@ -33,7 +33,7 @@
 |[04-30-FRI](04-30-FRI)|-|-|
 |[04-29-THU](04-29-THU)|-|-|
 |[04-28-WED](04-28-WED)|[주식가격](https://programmers.co.kr/learn/courses/30/lessons/42584)|-|
-|[04-27-TUE](04-27-TUE)|[구명보트](https://programmers.co.kr/learn/courses/30/lessons/42885)|Process vs Thread, DevOps, 컴퓨터 구조의 기초|
+|[04-27-TUE](04-27-TUE)|[구명보트](https://programmers.co.kr/learn/courses/30/lessons/42885)|컴퓨터 구조의 기초, DevOps, Process vs Thread|
 |[04-26-MON](04-26-MON)|[프린터](https://programmers.co.kr/learn/courses/30/lessons/42587)|-|
 <br/>
 
@@ -41,18 +41,18 @@
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
 |[04-23-FRI](04-23-FRI)|[올바른 괄호](https://programmers.co.kr/learn/courses/30/lessons/12909)|-|
-|[04-22-THU](04-22-THU)|[기능개발](https://programmers.co.kr/learn/courses/30/lessons/42586)|Operating System, Builder Pattern, Tree|
+|[04-22-THU](04-22-THU)|[기능개발](https://programmers.co.kr/learn/courses/30/lessons/42586)|Tree, Builder Pattern, Operating System|
 |[04-21-WED](04-21-WED)|[124 나라의 숫자](https://programmers.co.kr/learn/courses/30/lessons/12899)|-|
 |[04-20-TUE](04-20-TUE)|[다리를 지나는 트럭](https://programmers.co.kr/learn/courses/30/lessons/42583)|-|
 |[04-19-MON](04-19-MON)|[전화번호 목록](https://programmers.co.kr/learn/courses/30/lessons/42577)|-|
-|[04-18-SUN](04-18-SUN)|-|TCP vs UDP, 디자인 패턴의 개념 및 종류, Linear List|
+|[04-18-SUN](04-18-SUN)|-|Linear List, 디자인 패턴의 개념 및 종류, TCP vs UDP|
 <br/>
 
 **3주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
 |[04-16-FRI](04-16-FRI)|[H-Index](https://programmers.co.kr/learn/courses/30/lessons/42747)|-|
-|[04-15-THU](04-15-THU)|[카펫](https://programmers.co.kr/learn/courses/30/lessons/42842)|OSI 7 layer, Data Modeling, 순환 알고리즘|
+|[04-15-THU](04-15-THU)|[카펫](https://programmers.co.kr/learn/courses/30/lessons/42842)|순환 알고리즘, Data Modeling, OSI 7 layer|
 |[04-14-WED](04-14-WED)|[가장 큰 수](https://programmers.co.kr/learn/courses/30/lessons/42746)|-|
 |[04-13-TUE](04-13-TUE)|[위장](https://programmers.co.kr/learn/courses/30/lessons/42578)|-|
 |[04-12-MON](04-12-MON)|[피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|-|
