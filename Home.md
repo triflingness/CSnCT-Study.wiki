@@ -45,14 +45,14 @@
 |[04-21-WED](04-21-WED)|[124 나라의 숫자](https://programmers.co.kr/learn/courses/30/lessons/12899)|-|
 |[04-20-TUE](04-20-TUE)|[다리를 지나는 트럭](https://programmers.co.kr/learn/courses/30/lessons/42583)|-|
 |[04-19-MON](04-19-MON)|[전화번호 목록](https://programmers.co.kr/learn/courses/30/lessons/42577)|-|
-|[04-18-SUN](04-18-SUN)|-|Linear List, 디자인 패턴의 개념 및 종류, TCP vs UDP|
+|[04-18-SUN](04-18-SUN)|-|디자인 패턴의 개념 및 종류, TCP vs UDP, Linear List|
 <br/>
 
 **3주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
 |[04-16-FRI](04-16-FRI)|[H-Index](https://programmers.co.kr/learn/courses/30/lessons/42747)|-|
-|[04-15-THU](04-15-THU)|[카펫](https://programmers.co.kr/learn/courses/30/lessons/42842)|순환 알고리즘, Data Modeling, OSI 7 layer|
+|[04-15-THU](04-15-THU)|[카펫](https://programmers.co.kr/learn/courses/30/lessons/42842)|Data Modeling, OSI 7 layer, 순환 알고리즘|
 |[04-14-WED](04-14-WED)|[가장 큰 수](https://programmers.co.kr/learn/courses/30/lessons/42746)|-|
 |[04-13-TUE](04-13-TUE)|[위장](https://programmers.co.kr/learn/courses/30/lessons/42578)|-|
 |[04-12-MON](04-12-MON)|[피보나치 수](https://programmers.co.kr/learn/courses/30/lessons/12945)|-|
