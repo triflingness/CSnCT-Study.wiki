@@ -31,9 +31,9 @@
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
 |[04-30-FRI](04-30-FRI)|-|-|
-|[04-29-THU](04-29-THU)|-|Database System|
+|[04-29-THU](04-29-THU)|-|Database System, 컴퓨터 구조의 기초2|
 |[04-28-WED](04-28-WED)|[주식가격](https://programmers.co.kr/learn/courses/30/lessons/42584)|-|
-|[04-27-TUE](04-27-TUE)|[구명보트](https://programmers.co.kr/learn/courses/30/lessons/42885)|컴퓨터 구조의 기초, DevOps, Process vs Thread|
+|[04-27-TUE](04-27-TUE)|[구명보트](https://programmers.co.kr/learn/courses/30/lessons/42885)|DevOps, Process vs Thread, 컴퓨터 구조의 기초|
 |[04-26-MON](04-26-MON)|[프린터](https://programmers.co.kr/learn/courses/30/lessons/42587)|-|
 <br/>
 
@@ -41,7 +41,7 @@
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
 |[04-23-FRI](04-23-FRI)|[올바른 괄호](https://programmers.co.kr/learn/courses/30/lessons/12909)|-|
-|[04-22-THU](04-22-THU)|[기능개발](https://programmers.co.kr/learn/courses/30/lessons/42586)|Tree, Builder Pattern, Operating System|
+|[04-22-THU](04-22-THU)|[기능개발](https://programmers.co.kr/learn/courses/30/lessons/42586)|Builder Pattern, Operating System, Tree|
 |[04-21-WED](04-21-WED)|[124 나라의 숫자](https://programmers.co.kr/learn/courses/30/lessons/12899)|-|
 |[04-20-TUE](04-20-TUE)|[다리를 지나는 트럭](https://programmers.co.kr/learn/courses/30/lessons/42583)|-|
 |[04-19-MON](04-19-MON)|[전화번호 목록](https://programmers.co.kr/learn/courses/30/lessons/42577)|-|
