@@ -30,7 +30,7 @@
 **5주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[04-30-FRI](04-30-FRI)|-|-|
+|[04-30-FRI](04-30-FRI)|[문자열 압축](https://programmers.co.kr/learn/courses/30/lessons/60057)|-|
 |[04-29-THU](04-29-THU)|[더 맵게](https://programmers.co.kr/learn/courses/30/lessons/42626)|컴퓨터 구조의 기초2, Database System, HTTP vs HTTPS|
 |[04-28-WED](04-28-WED)|[주식가격](https://programmers.co.kr/learn/courses/30/lessons/42584)|-|
 |[04-27-TUE](04-27-TUE)|[구명보트](https://programmers.co.kr/learn/courses/30/lessons/42885)|컴퓨터 구조의 기초, DevOps, Process vs Thread|
