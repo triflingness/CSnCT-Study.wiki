@@ -34,7 +34,7 @@
 |[05-07-FRI](05-07-FRI)|-|-|
 |[05-06-THU](05-06-THU)|-|-|
 |[05-05-WED](05-05-WED)|-|-|
-|[05-04-TUE](05-04-TUE)|-|-|
+|[05-04-TUE](05-04-TUE)|[큰 수 만들기](https://programmers.co.kr/learn/courses/30/lessons/42883)|-|
 |[05-03-MON](05-03-MON)|[타겟 넘버](https://programmers.co.kr/learn/courses/30/lessons/43165)|-|
 |[05-02-SUN](05-02-SUN)|-|Docker, Cookie vs Session|
 <br/>
