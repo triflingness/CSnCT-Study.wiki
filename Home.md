@@ -33,7 +33,7 @@
 |-|:-:|:-:|
 |[05-07-FRI](05-07-FRI)|-|-|
 |[05-06-THU](05-06-THU)|-|-|
-|[05-05-WED](05-05-WED)|-|-|
+|[05-05-WED](05-05-WED)|[짝지어 제거하기](https://programmers.co.kr/learn/courses/30/lessons/12973)|-|
 |[05-04-TUE](05-04-TUE)|[DFS와 BFS](https://www.acmicpc.net/problem/1260)|-|
 |[05-03-MON](05-03-MON)|[타겟 넘버](https://programmers.co.kr/learn/courses/30/lessons/43165)|-|
 |[05-02-SUN](05-02-SUN)|-|컴퓨터의 발전과 성능, Docker, Cookie vs Session|
