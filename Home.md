@@ -34,7 +34,7 @@
 |[05-14-FRI](05-14-FRI)|-|-|
 |[05-13-THU](05-13-THU)|-|-|
 |[05-12-WED](05-12-WED)|-|-|
-|[05-11-TUE](05-11-TUE)|[스킬트리](https://programmers.co.kr/learn/courses/30/lessons/49993)|-|
+|[05-11-TUE](05-11-TUE)|[스킬트리](https://programmers.co.kr/learn/courses/30/lessons/49993)|Greedy Algorithm|
 |[05-10-MON](05-10-MON)|-|-|
 |[05-09-SUN](05-09-SUN)|-|-|
 <br/>
