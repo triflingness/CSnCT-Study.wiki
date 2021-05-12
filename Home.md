@@ -28,10 +28,21 @@
 # 📖오늘의 공부
 
 ### 📆2021/05
+**3주차**
+|날짜|CT문제|CS주제
+|-|:-:|:-:|
+|[05-21-FRI](05-21-FRI)|-|-|
+|[05-20-THU](05-20-THU)|-|-|
+|[05-19-WED](05-19-WED)|-|-|
+|[05-18-TUE](05-18-TUE)|-|-|
+|[05-17-MON](05-17-MON)|-|-|
+|[05-16-SUN](05-16-SUN)|-|-|
+<br/>
+
 **2주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[05-14-FRI](05-14-FRI)|-|-|
+|[05-14-FRI](05-14-FRI)|[조이스틱](https://programmers.co.kr/learn/courses/30/lessons/42860)|-|
 |[05-13-THU](05-13-THU)|[괄호 변환](https://programmers.co.kr/learn/courses/30/lessons/60058)|-|
 |[05-12-WED](05-12-WED)|[멀쩡한 사각형](https://programmers.co.kr/learn/courses/30/lessons/62048)|-|
 |[05-11-TUE](05-11-TUE)|[스킬트리](https://programmers.co.kr/learn/courses/30/lessons/49993)|CISC와 RISC, 관계 데이터 모델과 제약조건, Greedy Algorithm|
