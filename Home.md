@@ -35,7 +35,7 @@
 |[05-20-THU](05-20-THU)|-|-|
 |[05-19-WED](05-19-WED)|-|-|
 |[05-18-TUE](05-18-TUE)|-|-|
-|[05-17-MON](05-17-MON)|-|-|
+|[05-17-MON](05-17-MON)|[예상 대진표](https://programmers.co.kr/learn/courses/30/lessons/12985)|-|
 |[05-16-SUN](05-16-SUN)|-|파이프라인, Clean Code, Dynamic Programming|
 <br/>
 
