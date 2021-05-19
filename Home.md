@@ -32,7 +32,7 @@
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
 |[05-21-FRI](05-21-FRI)|-|-|
-|[05-20-THU](05-20-THU)|-|-|
+|[05-20-THU](05-20-THU)|[배달](https://programmers.co.kr/learn/courses/30/lessons/12978)|-|
 |[05-19-WED](05-19-WED)|[2개 이하로 다른 비트](https://programmers.co.kr/learn/courses/30/lessons/77885)|-|
 |[05-18-TUE](05-18-TUE)|[오픈채팅방](https://programmers.co.kr/learn/courses/30/lessons/42888)|-|
 |[05-17-MON](05-17-MON)|[예상 대진표](https://programmers.co.kr/learn/courses/30/lessons/12985)|-|
