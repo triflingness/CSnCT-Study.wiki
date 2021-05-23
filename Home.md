@@ -28,10 +28,21 @@
 # 📖오늘의 공부
 
 ### 📆2021/05
+**4주차**
+|날짜|CT문제|CS주제
+|-|:-:|:-:|
+|[05-28-FRI](05-28-FRI)|-|-|
+|[05-27-THU](05-27-THU)|-|-|
+|[05-26-WED](05-26-WED)|-|-|
+|[05-25-TUE](05-25-TUE)|-|-|
+|[05-24-MON](05-24-MON)|-|-|
+|[05-23-SUN](05-23-SUN)|-|-|
+<br/>
+
 **3주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[05-21-FRI](05-21-FRI)|-|-|
+|[05-21-FRI](05-21-FRI)|[큰 수 만들기](https://programmers.co.kr/learn/courses/30/lessons/42883)|-|
 |[05-20-THU](05-20-THU)|[배달](https://programmers.co.kr/learn/courses/30/lessons/12978)|Pipeline Hazard, Abstract Factory & Singleton Pattern, HTTP의 GET, POST|
 |[05-19-WED](05-19-WED)|[2개 이하로 다른 비트](https://programmers.co.kr/learn/courses/30/lessons/77885)|-|
 |[05-18-TUE](05-18-TUE)|[오픈채팅방](https://programmers.co.kr/learn/courses/30/lessons/42888)|-|
