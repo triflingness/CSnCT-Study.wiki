@@ -35,7 +35,7 @@
 |[05-27-THU](05-27-THU)|[괄호 회전하기](https://programmers.co.kr/learn/courses/30/lessons/76502)|-|
 |[05-26-WED](05-26-WED)|-|-|
 |[05-25-TUE](05-25-TUE)|-|-|
-|[05-24-MON](05-24-MON)|[단체사진 찍기](https://programmers.co.kr/learn/courses/30/lessons/1835)|-|
+|[05-24-MON](05-24-MON)|[수식 최대화](https://programmers.co.kr/learn/courses/30/lessons/67257)|-|
 |[05-23-SUN](05-23-SUN)|-|Linux, 관계 대수, TCP/IP 4계층|
 <br/>
 
