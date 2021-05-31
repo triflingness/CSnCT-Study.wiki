@@ -31,7 +31,7 @@
 **5주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[05-31-MON](05-31-MON)|[튜플](https://programmers.co.kr/learn/courses/30/lessons/64065)|-|
+|[05-31-MON](05-31-MON)|[튜플](https://programmers.co.kr/learn/courses/30/lessons/64065)|DDL|
 <br/>
 
 **4주차**
