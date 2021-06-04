@@ -31,7 +31,7 @@
 **5주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[06-04-FRI](06-04-FRI)|-|-|
+|[06-04-FRI](06-04-FRI)|[메뉴 리뉴얼](https://programmers.co.kr/learn/courses/30/lessons/72411)|-|
 |[06-03-THU](06-03-THU)|[최댓값 구하기](https://programmers.co.kr/learn/courses/30/lessons/59415)|Shell의 기본, JVM, JRE, JDK, CPU 스케줄링|
 |[06-02-WED](06-02-WED)|-|-|
 |[06-01-TUE](06-01-TUE)|[고양이와 개는 몇 마리 있을까](https://programmers.co.kr/learn/courses/30/lessons/59040)|-|
