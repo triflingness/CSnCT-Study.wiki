@@ -36,7 +36,7 @@
 |[06-09-WED](06-09-WED)|-|-|
 |[06-08-TUE](06-08-TUE)|-|-|
 |[06-07-MON](06-07-MON)|-|-|
-|[06-06-SUN](06-06-SUN)|-|Shell script, |
+|[06-06-SUN](06-06-SUN)|-|Shell script, DML/DCL/TCL, |
 <br/>
 
 **1주차**
