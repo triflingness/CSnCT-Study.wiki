@@ -33,7 +33,7 @@
 |-|:-:|:-:|
 |[06-11-FRI](06-11-FRI)|-|-|
 |[06-10-THU](06-10-THU)|-|-|
-|[06-09-WED](06-09-WED)|-|-|
+|[06-09-WED](06-09-WED)|[역순 정렬하기](https://programmers.co.kr/learn/courses/30/lessons/59035)|-|
 |[06-08-TUE](06-08-TUE)|-|-|
 |[06-07-MON](06-07-MON)|[신규 아이디 추천](https://programmers.co.kr/learn/courses/30/lessons/72410)|-|
 |[06-06-SUN](06-06-SUN)|-|Shell script, DML/DCL/TCL, Backtracking|
