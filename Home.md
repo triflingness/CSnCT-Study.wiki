@@ -32,7 +32,7 @@
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
 |[06-11-FRI](06-11-FRI)|-|-|
-|[06-10-THU](06-10-THU)|-|-|
+|[06-10-THU](06-10-THU)|-|OAuth|
 |[06-09-WED](06-09-WED)|[뉴스 클러스터링](https://programmers.co.kr/learn/courses/30/lessons/17677)|-|
 |[06-08-TUE](06-08-TUE)|[역순 정렬하기](https://programmers.co.kr/learn/courses/30/lessons/59035)|-|
 |[06-07-MON](06-07-MON)|[신규 아이디 추천](https://programmers.co.kr/learn/courses/30/lessons/72410)|-|
