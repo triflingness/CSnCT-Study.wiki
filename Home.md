@@ -35,7 +35,7 @@
 |[06-17-THU](06-17-THU)|-|-|
 |[06-16-WED](06-16-WED)|-|-|
 |[06-15-TUE](06-15-TUE)|-|-|
-|[06-14-MON](06-14-MON)|[소수 찾기](https://programmers.co.kr/learn/courses/30/lessons/42839)|JWT|
+|[06-14-MON](06-14-MON)|[소수 찾기](https://programmers.co.kr/learn/courses/30/lessons/42839)|쉘 프로그래밍 기초 문법,JWT|
 <br/>
 
 **2주차**
