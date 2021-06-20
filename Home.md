@@ -43,7 +43,7 @@
 **3주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[06-18-FRI](06-18-FRI)|-|프로세스 관리, ORM, 정렬 알고리즘1|
+|[06-18-FRI](06-18-FRI)|[점프와 순간 이동](https://programmers.co.kr/learn/courses/30/lessons/12980)|프로세스 관리, ORM, 정렬 알고리즘1|
 |[06-17-THU](06-17-THU)|[게임 맵 최단거리](https://programmers.co.kr/learn/courses/30/lessons/1844)|-|
 |[06-16-WED](06-16-WED)|-|-|
 |[06-15-TUE](06-15-TUE)|[JadenCase 문자열 만들기](https://programmers.co.kr/learn/courses/30/lessons/12951)|-|
