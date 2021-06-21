@@ -45,7 +45,7 @@
 |-|:-:|:-:|
 |[06-18-FRI](06-18-FRI)|[점프와 순간 이동](https://programmers.co.kr/learn/courses/30/lessons/12980)|프로세스 관리, ORM, 정렬 알고리즘1|
 |[06-17-THU](06-17-THU)|[게임 맵 최단거리](https://programmers.co.kr/learn/courses/30/lessons/1844)|-|
-|[06-16-WED](06-16-WED)|-|-|
+|[06-16-WED](06-16-WED)|[모든 레코드 조회하기](https://programmers.co.kr/learn/courses/30/lessons/59034)|-|
 |[06-15-TUE](06-15-TUE)|[JadenCase 문자열 만들기](https://programmers.co.kr/learn/courses/30/lessons/12951)|-|
 |[06-14-MON](06-14-MON)|[소수 찾기](https://programmers.co.kr/learn/courses/30/lessons/42839)|쉘 프로그래밍 기초 문법,JWT|
 <br/>
@@ -53,7 +53,7 @@
 **2주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[06-11-FRI](06-11-FRI)|-|-|
+|[06-11-FRI](06-11-FRI)|[역순 정렬하기](https://programmers.co.kr/learn/courses/30/lessons/59035)|-|
 |[06-10-THU](06-10-THU)|[행렬 테두리 회전하기](https://programmers.co.kr/learn/courses/30/lessons/77485)|shell script 변수,OAuth, Recursive Call Algorithm(재귀 함수)|
 |[06-09-WED](06-09-WED)|[뉴스 클러스터링](https://programmers.co.kr/learn/courses/30/lessons/17677)|-|
 |[06-08-TUE](06-08-TUE)|[역순 정렬하기](https://programmers.co.kr/learn/courses/30/lessons/59035)|-|
