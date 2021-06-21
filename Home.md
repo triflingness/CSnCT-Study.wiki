@@ -53,7 +53,7 @@
 **2주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[06-11-FRI](06-11-FRI)|[역순 정렬하기](https://programmers.co.kr/learn/courses/30/lessons/59035)|-|
+|[06-11-FRI](06-11-FRI)|[아픈 동물 찾기](https://programmers.co.kr/learn/courses/30/lessons/59036)|-|
 |[06-10-THU](06-10-THU)|[행렬 테두리 회전하기](https://programmers.co.kr/learn/courses/30/lessons/77485)|shell script 변수,OAuth, Recursive Call Algorithm(재귀 함수)|
 |[06-09-WED](06-09-WED)|[뉴스 클러스터링](https://programmers.co.kr/learn/courses/30/lessons/17677)|-|
 |[06-08-TUE](06-08-TUE)|[역순 정렬하기](https://programmers.co.kr/learn/courses/30/lessons/59035)|-|
