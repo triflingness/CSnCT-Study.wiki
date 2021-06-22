@@ -34,7 +34,7 @@
 |[06-25-FRI](06-25-FRI)|-|-|
 |[06-24-THU](06-24-THU)|[어린 동물 찾기](https://programmers.co.kr/learn/courses/30/lessons/59037)|Java|
 |[06-23-WED](06-23-WED)|-|-|
-|[06-22-TUE](06-22-TUE)|-|-|
+|[06-22-TUE](06-22-TUE)|[동명 동물 수 찾기](https://programmers.co.kr/learn/courses/30/lessons/59041)|-|
 |[06-21-MON](06-21-MON)|[이름이 없는 동물의 아이디](https://programmers.co.kr/learn/courses/30/lessons/59039)|-|
 |[06-20-SUN](06-20-SUN)|-|리눅스 작업 제어, SQL 활용, 정렬 알고리즘2|
 <br/>
