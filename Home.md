@@ -31,7 +31,7 @@
 **4주차**
 |날짜|CT문제|CS주제
 |-|:-:|:-:|
-|[06-25-FRI](06-25-FRI)|-|-|
+|[06-25-FRI](06-25-FRI)|[여러 기준으로 정렬하기](https://programmers.co.kr/learn/courses/30/lessons/59404)|-|
 |[06-24-THU](06-24-THU)|[어린 동물 찾기](https://programmers.co.kr/learn/courses/30/lessons/59037)|작업 예약, Java, 정렬 알고리즘|
 |[06-23-WED](06-23-WED)|[상위 n개 레코드](https://programmers.co.kr/learn/courses/30/lessons/59405)|-|
 |[06-22-TUE](06-22-TUE)|[동명 동물 수 찾기](https://programmers.co.kr/learn/courses/30/lessons/59041)|-|
