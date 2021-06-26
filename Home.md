@@ -27,9 +27,21 @@
 
 # 📖오늘의 공부
 
+### 📆2021/07
+**1주차**
+|날짜|CT문제|CS주제|
+|-|:-:|:-:|
+|[07-02-FRI](07-02-FRI)|-|-|
+|[07-01-THU](07-01-THU)|-|-|
+|[06-30-WED](06-30-WED)|-|-|
+|[06-29-TUE](06-29-TUE)|-|-|
+|[06-28-MON](06-28-MON)|-|-|
+|[06-27-SUN](06-27-SUN)|-|Git|
+<br/>
+
 ### 📆2021/06
 **4주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[06-25-FRI](06-25-FRI)|[여러 기준으로 정렬하기](https://programmers.co.kr/learn/courses/30/lessons/59404)|-|
 |[06-24-THU](06-24-THU)|[어린 동물 찾기](https://programmers.co.kr/learn/courses/30/lessons/59037)|작업 예약, Java, 정렬 알고리즘|
@@ -39,9 +51,8 @@
 |[06-20-SUN](06-20-SUN)|-|리눅스 작업 제어, SQL 활용, 정렬 알고리즘2|
 <br/>
 
-### 📆2021/06
 **3주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[06-18-FRI](06-18-FRI)|[점프와 순간 이동](https://programmers.co.kr/learn/courses/30/lessons/12980)|프로세스 관리, ORM, 정렬 알고리즘1|
 |[06-17-THU](06-17-THU)|[게임 맵 최단거리](https://programmers.co.kr/learn/courses/30/lessons/1844)|-|
@@ -51,7 +62,7 @@
 <br/>
 
 **2주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[06-11-FRI](06-11-FRI)|[아픈 동물 찾기](https://programmers.co.kr/learn/courses/30/lessons/59036)|-|
 |[06-10-THU](06-10-THU)|[행렬 테두리 회전하기](https://programmers.co.kr/learn/courses/30/lessons/77485)|shell script 변수,OAuth, Recursive Call Algorithm(재귀 함수)|
@@ -62,7 +73,7 @@
 <br/>
 
 **1주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[06-04-FRI](06-04-FRI)|[메뉴 리뉴얼](https://programmers.co.kr/learn/courses/30/lessons/72411)|-|
 |[06-03-THU](06-03-THU)|[최댓값 구하기](https://programmers.co.kr/learn/courses/30/lessons/59415)|Shell의 기본, JVM, JRE, JDK, CPU 스케줄링|
@@ -73,7 +84,7 @@
 
 ### 📆2021/05
 **4주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[05-28-FRI](05-28-FRI)|[루시와 엘라 찾기](https://programmers.co.kr/learn/courses/30/lessons/59046)|-|
 |[05-27-THU](05-27-THU)|[괄호 회전하기](https://programmers.co.kr/learn/courses/30/lessons/76502)|-|
@@ -84,7 +95,7 @@
 <br/>
 
 **3주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[05-21-FRI](05-21-FRI)|[큰 수 만들기](https://programmers.co.kr/learn/courses/30/lessons/42883)|-|
 |[05-20-THU](05-20-THU)|[배달](https://programmers.co.kr/learn/courses/30/lessons/12978)|Pipeline Hazard, Abstract Factory & Singleton Pattern, HTTP의 GET, POST|
@@ -95,7 +106,7 @@
 <br/>
 
 **2주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[05-14-FRI](05-14-FRI)|[조이스틱](https://programmers.co.kr/learn/courses/30/lessons/42860)|-|
 |[05-13-THU](05-13-THU)|[괄호 변환](https://programmers.co.kr/learn/courses/30/lessons/60058)|-|
@@ -105,7 +116,7 @@
 <br/>
 
 **1주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[05-07-FRI](05-07-FRI)|[미로탐색](https://www.acmicpc.net/problem/2178)|-|
 |[05-06-THU](05-06-THU)|[최댓값과 최솟값](https://programmers.co.kr/learn/courses/30/lessons/12939)|Hashing, Prototype&Factory Method Pattern, DFS와 BFS|
@@ -117,7 +128,7 @@
 
 ### 📆2021/04
 **5주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[04-30-FRI](04-30-FRI)|[문자열 압축](https://programmers.co.kr/learn/courses/30/lessons/60057)|-|
 |[04-29-THU](04-29-THU)|[더 맵게](https://programmers.co.kr/learn/courses/30/lessons/42626)|컴퓨터 구조의 기초2, Database System, HTTP vs HTTPS|
@@ -127,7 +138,7 @@
 <br/>
 
 **4주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[04-23-FRI](04-23-FRI)|[올바른 괄호](https://programmers.co.kr/learn/courses/30/lessons/12909)|-|
 |[04-22-THU](04-22-THU)|[기능개발](https://programmers.co.kr/learn/courses/30/lessons/42586)|Tree, Builder Pattern, Operating System|
@@ -138,7 +149,7 @@
 <br/>
 
 **3주차**
-|날짜|CT문제|CS주제
+|날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[04-16-FRI](04-16-FRI)|[H-Index](https://programmers.co.kr/learn/courses/30/lessons/42747)|-|
 |[04-15-THU](04-15-THU)|[카펫](https://programmers.co.kr/learn/courses/30/lessons/42842)|순환 알고리즘, Data Modeling, OSI 7 layer|
