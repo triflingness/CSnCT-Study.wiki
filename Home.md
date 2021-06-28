@@ -35,7 +35,7 @@
 |[07-01-THU](07-01-THU)|-|-|
 |[06-30-WED](06-30-WED)|-|-|
 |[06-29-TUE](06-29-TUE)|-|-|
-|[06-28-MON](06-28-MON)|-|-|
+|[06-28-MON](06-28-MON)|[NULL 처리하기](https://programmers.co.kr/learn/courses/30/lessons/59410)|-|
 |[06-27-SUN](06-27-SUN)|-|리눅스 사용자 관리, Git, 로드 밸런싱|
 <br/>
 
