@@ -45,7 +45,7 @@
 |[07-02-FRI](07-02-FRI)|-|-|
 |[07-01-THU](07-01-THU)|-|-|
 |[06-30-WED](06-30-WED)|[음양 더하기](https://programmers.co.kr/learn/courses/30/lessons/76501)|-|
-|[06-29-TUE](06-29-TUE)|-|-|
+|[06-29-TUE](06-29-TUE)|[최솟값 구하기](https://programmers.co.kr/learn/courses/30/lessons/59038)|-|
 |[06-28-MON](06-28-MON)|[NULL 처리하기](https://programmers.co.kr/learn/courses/30/lessons/59410)|-|
 |[06-27-SUN](06-27-SUN)|-|리눅스 사용자 관리, Git, 로드 밸런싱|
 <br/>
