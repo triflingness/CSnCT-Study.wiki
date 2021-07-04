@@ -42,7 +42,7 @@
 **1주차**
 |날짜|CT문제|CS주제|
 |-|:-:|:-:|
-|[07-02-FRI](07-02-FRI)|-|-|
+|[07-02-FRI](07-02-FRI)|[루시와 엘라 찾기](https://programmers.co.kr/learn/courses/30/lessons/59046)|-|
 |[07-01-THU](07-01-THU)|-|-|
 |[06-30-WED](06-30-WED)|[음양 더하기](https://programmers.co.kr/learn/courses/30/lessons/76501)|-|
 |[06-29-TUE](06-29-TUE)|[최솟값 구하기](https://programmers.co.kr/learn/courses/30/lessons/59038)|-|
