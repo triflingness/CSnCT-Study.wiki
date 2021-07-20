@@ -33,7 +33,7 @@
 |-|:-:|:-:|
 |[07-23-FRI](07-23-FRI)|-|-|
 |[07-22-THU](07-22-THU)|-|-|
-|[07-21-WED](07-21-WED)|-|-|
+|[07-21-WED](07-21-WED)|[입양 시각 구하기(1)](https://programmers.co.kr/learn/courses/30/lessons/59412)|-|
 |[07-20-TUE](07-20-TUE)|[영어 끝말잇기](https://programmers.co.kr/learn/courses/30/lessons/12981)|-|
 |[07-19-MON](07-19-MON)|-|-|
 |[07-18-SUN](07-18-SUN)|-|함수 호출 방식, 병행 프로세스|
