@@ -32,7 +32,7 @@
 |날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[07-23-FRI](07-23-FRI)|-|-|
-|[07-22-THU](07-22-THU)|-|-|
+|[07-22-THU](07-22-THU)|[DATETIME에서 DATE로 형 변환](https://programmers.co.kr/learn/courses/30/lessons/59414)|-|
 |[07-21-WED](07-21-WED)|[입양 시각 구하기(1)](https://programmers.co.kr/learn/courses/30/lessons/59412)|-|
 |[07-20-TUE](07-20-TUE)|[영어 끝말잇기](https://programmers.co.kr/learn/courses/30/lessons/12981)|-|
 |[07-19-MON](07-19-MON)|-|-|
@@ -65,7 +65,7 @@
 **1주차**
 |날짜|CT문제|CS주제|
 |-|:-:|:-:|
-|[07-02-FRI](07-02-FRI)|[루시와 엘라 찾기](https://programmers.co.kr/learn/courses/30/lessons/59046)|-|
+|[07-02-FRI](07-02-FRI)|[중복 제거하기](https://programmers.co.kr/learn/courses/30/lessons/59408)|-|
 |[07-01-THU](07-01-THU)|-|-|
 |[06-30-WED](06-30-WED)|[음양 더하기](https://programmers.co.kr/learn/courses/30/lessons/76501)|-|
 |[06-29-TUE](06-29-TUE)|[최솟값 구하기](https://programmers.co.kr/learn/courses/30/lessons/59038)|-|
