@@ -31,7 +31,7 @@
 **4주차**
 |날짜|CT문제|CS주제|
 |-|:-:|:-:|
-|[07-23-FRI](07-23-FRI)|-|-|
+|[07-23-FRI](07-23-FRI)|[땅따먹기](https://programmers.co.kr/learn/courses/30/lessons/12913)|-|
 |[07-22-THU](07-22-THU)|[DATETIME에서 DATE로 형 변환](https://programmers.co.kr/learn/courses/30/lessons/59414)|네트워크 설정, 상호배제 방법1|
 |[07-21-WED](07-21-WED)|[입양 시각 구하기(1)](https://programmers.co.kr/learn/courses/30/lessons/59412)|-|
 |[07-20-TUE](07-20-TUE)|[영어 끝말잇기](https://programmers.co.kr/learn/courses/30/lessons/12981)|-|
