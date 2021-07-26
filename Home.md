@@ -36,7 +36,7 @@
 |[07-29-THU](07-29-THU)|-|-|
 |[07-28-WED](07-28-WED)|-|-|
 |[07-27-TUE](07-27-TUE)|-|-|
-|[07-26-MON](07-26-MON)|-|-|
+|[07-26-MON](07-26-MON)|[등산로 조성](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5PoOKKAPIDFAUq&categoryId=AV5PoOKKAPIDFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=1&&&&&&&&&)|-|
 |[07-25-SUN](07-25-SUN)|-|네트워크 상태 확인, 그룹함수, Monitor|
 <br/>
 
