@@ -47,7 +47,7 @@
 |[07-22-THU](07-22-THU)|[DATETIME에서 DATE로 형 변환](https://programmers.co.kr/learn/courses/30/lessons/59414)|네트워크 설정, 상호배제 방법1|
 |[07-21-WED](07-21-WED)|[입양 시각 구하기(1)](https://programmers.co.kr/learn/courses/30/lessons/59412)|-|
 |[07-20-TUE](07-20-TUE)|[영어 끝말잇기](https://programmers.co.kr/learn/courses/30/lessons/12981)|-|
-|[07-19-MON](07-19-MON)|[탈주범 검거](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5PpLlKAQ4DFAUq&categoryId=AV5PpLlKAQ4DFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=1)|-|
+|[07-19-MON](07-19-MON)|[초심사의 회문 검사](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5PyTLqAf4DFAUq&categoryId=AV5PyTLqAf4DFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=1)|-|
 |[07-18-SUN](07-18-SUN)|-|함수 호출 방식, 서브쿼리, 병행 프로세스|
 <br/>
 
