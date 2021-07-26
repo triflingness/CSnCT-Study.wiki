@@ -36,7 +36,7 @@
 |[07-29-THU](07-29-THU)|-|-|
 |[07-28-WED](07-28-WED)|-|-|
 |[07-27-TUE](07-27-TUE)|-|-|
-|[07-26-MON](07-26-MON)|[등산로 조성](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5PoOKKAPIDFAUq&categoryId=AV5PoOKKAPIDFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=1&&&&&&&&&)|-|
+|[07-26-MON](07-26-MON)|[무선 충전](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWXRDL1aeugDFAUo&categoryId=AWXRDL1aeugDFAUo&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=5)|-|
 |[07-25-SUN](07-25-SUN)|-|네트워크 상태 확인, 그룹함수, Monitor|
 <br/>
 
@@ -47,7 +47,7 @@
 |[07-22-THU](07-22-THU)|[DATETIME에서 DATE로 형 변환](https://programmers.co.kr/learn/courses/30/lessons/59414)|네트워크 설정, 상호배제 방법1|
 |[07-21-WED](07-21-WED)|[입양 시각 구하기(1)](https://programmers.co.kr/learn/courses/30/lessons/59412)|-|
 |[07-20-TUE](07-20-TUE)|[영어 끝말잇기](https://programmers.co.kr/learn/courses/30/lessons/12981)|-|
-|[07-19-MON](07-19-MON)|-|-|
+|[07-19-MON](07-19-MON)|[탈주범 검거](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5PpLlKAQ4DFAUq&categoryId=AV5PpLlKAQ4DFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=1)|-|
 |[07-18-SUN](07-18-SUN)|-|함수 호출 방식, 서브쿼리, 병행 프로세스|
 <br/>
 
@@ -56,7 +56,7 @@
 |-|:-:|:-:|
 |[07-16-FRI](07-16-FRI)|-|-|
 |[07-15-THU](07-15-THU)|-|-|
-|[07-14-WED](07-14-WED)|-|-|
+|[07-14-WED](07-14-WED)|[벌꿀채취](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5V4A46AdIDFAWu&categoryId=AV5V4A46AdIDFAWu&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=2)|-|
 |[07-13-TUE](07-13-TUE)|-|-|
 |[07-12-MON](07-12-MON)|-|-|
 |[07-11-SUN](07-11-SUN)|-|리눅스 디스크 관리, 조인, 허브, 스위치, 라우터|
@@ -66,10 +66,10 @@
 **2주차**
 |날짜|CT문제|CS주제|
 |-|:-:|:-:|
-|[07-09-FRI](07-09-FRI)|-|-|
+|[07-09-FRI](07-09-FRI)|[가능한 시험 점수](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWHPkqBqAEsDFAUn&categoryId=AWHPkqBqAEsDFAUn&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=3)|-|
 |[07-08-THU](07-08-THU)|[거리두기 확인하기](https://programmers.co.kr/learn/courses/30/lessons/81302)|리눅스 디스크 추가, SQL 응용, 전송방식|
 |[07-07-WED](07-07-WED)|-|-|
-|[07-06-TUE](07-06-TUE)|-|-|
+|[07-06-TUE](07-06-TUE)|[수영장](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5PpFQaAQMDFAUq&categoryId=AV5PpFQaAQMDFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=1)|-|
 |[07-05-MON](07-05-MON)|[행렬의 곱셈](https://programmers.co.kr/learn/courses/30/lessons/12949)|-|
 |[07-04-SUN](07-04-SUN)|-|리눅스 파일 시스템, 내장형 함수, IP 주소 체계|
 <br/>
@@ -78,7 +78,7 @@
 |날짜|CT문제|CS주제|
 |-|:-:|:-:|
 |[07-02-FRI](07-02-FRI)|[중복 제거하기](https://programmers.co.kr/learn/courses/30/lessons/59408)|-|
-|[07-01-THU](07-01-THU)|-|-|
+|[07-01-THU](07-01-THU)|[백만장자 프로젝트](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5LrsUaDxcDFAXc&categoryId=AV5LrsUaDxcDFAXc&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=1)|-|
 |[06-30-WED](06-30-WED)|[음양 더하기](https://programmers.co.kr/learn/courses/30/lessons/76501)|-|
 |[06-29-TUE](06-29-TUE)|[최솟값 구하기](https://programmers.co.kr/learn/courses/30/lessons/59038)|-|
 |[06-28-MON](06-28-MON)|[NULL 처리하기](https://programmers.co.kr/learn/courses/30/lessons/59410)|-|
