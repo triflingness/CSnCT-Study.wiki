@@ -34,7 +34,7 @@
 |-|:-:|:-:|
 |[07-30-FRI](07-30-FRI)|-|-|
 |[07-29-THU](07-29-THU)|-|-|
-|[07-28-WED](07-28-WED)|-|-|
+|[07-28-WED](07-28-WED)|[등굣길](https://programmers.co.kr/learn/courses/30/lessons/42898)|-|
 |[07-27-TUE](07-27-TUE)|-|-|
 |[07-26-MON](07-26-MON)|[무선 충전](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWXRDL1aeugDFAUo&categoryId=AWXRDL1aeugDFAUo&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=5)|-|
 |[07-25-SUN](07-25-SUN)|-|네트워크 상태 확인, 그룹함수, Monitor|
