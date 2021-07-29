@@ -32,7 +32,7 @@
 **5주차**
 |날짜|CT문제|CS주제|
 |-|:-:|:-:|
-|[07-30-FRI](07-30-FRI)|-|-|
+|[07-30-FRI](07-30-FRI)|Telnet&SSH&VNC, |-|
 |[07-29-THU](07-29-THU)|[지그재그 숫자](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5PxmBqAe8DFAUq&categoryId=AV5PxmBqAe8DFAUq&categoryType=CODE&problemTitle=&orderBy=FIRST_REG_DATETIME&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=1&&&&&&&&&&)|-|
 |[07-28-WED](07-28-WED)|[등굣길](https://programmers.co.kr/learn/courses/30/lessons/42898)|-|
 |[07-27-TUE](07-27-TUE)|[없어진 기록 찾기](https://programmers.co.kr/learn/courses/30/lessons/59042)|-|
