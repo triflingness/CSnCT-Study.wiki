@@ -57,7 +57,7 @@
 |[07-16-FRI](07-16-FRI)|-|-|
 |[07-15-THU](07-15-THU)|-|-|
 |[07-14-WED](07-14-WED)|[벌꿀채취](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5V4A46AdIDFAWu&categoryId=AV5V4A46AdIDFAWu&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=2)|-|
-|[07-13-TUE](07-13-TUE)|-|-|
+|[07-13-TUE](07-13-TUE)|[Flatten](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV139KOaABgCFAYh&categoryId=AV139KOaABgCFAYh&categoryType=CODE&problemTitle=1208&orderBy=FIRST_REG_DATETIME&selectCodeLang=ALL&select-1=&pageSize=10&pageIndex=1)|-|
 |[07-12-MON](07-12-MON)|-|-|
 |[07-11-SUN](07-11-SUN)|-|리눅스 디스크 관리, 조인, 허브, 스위치, 라우터|
 <br/>
