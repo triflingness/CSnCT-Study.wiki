@@ -68,7 +68,7 @@
 |-|:-:|:-:|
 |[07-09-FRI](07-09-FRI)|[가능한 시험 점수](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWHPkqBqAEsDFAUn&categoryId=AWHPkqBqAEsDFAUn&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=3)|-|
 |[07-08-THU](07-08-THU)|[거리두기 확인하기](https://programmers.co.kr/learn/courses/30/lessons/81302)|리눅스 디스크 추가, SQL 응용, 전송방식|
-|[07-07-WED](07-07-WED)|-|-|
+|[07-07-WED](07-07-WED)|[달팽이 숫자](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5PobmqAPoDFAUq&categoryId=AV5PobmqAPoDFAUq&categoryType=CODE&problemTitle=1954&orderBy=FIRST_REG_DATETIME&selectCodeLang=ALL&select-1=&pageSize=10&pageIndex=1)|-|
 |[07-06-TUE](07-06-TUE)|[수영장](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5PpFQaAQMDFAUq&categoryId=AV5PpFQaAQMDFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=&pageSize=10&pageIndex=1)|-|
 |[07-05-MON](07-05-MON)|[행렬의 곱셈](https://programmers.co.kr/learn/courses/30/lessons/12949)|-|
 |[07-04-SUN](07-04-SUN)|-|리눅스 파일 시스템, 내장형 함수, IP 주소 체계|
