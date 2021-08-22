@@ -2,14 +2,14 @@
 ### 2기
 |이름|아이디|담당|
 |-|-|:-:|
-|김은지|[@gogodit](https://github.com/gogodit)|Data Structure, Linux, Computer Architecture|
-|김효빈|[@kimyovin](https://github.com/kimyovin)|Network, OS, Algorithm|
+|김은지|[@gogodit](https://github.com/gogodit)|Data Structure, Database, Design Pattern|
+|김효빈|[@kimyovin](https://github.com/kimyovin)|Network, OS, Algorithm, IT Common Sense|
 
 <details>
 <summary>History</summary>
 <div markdown="1">  
      
-### 1기
+### 1기(~2021.08.22)
 > |이름|아이디|담당|
 > |-|-|:-:|
 > |김은지|[@gogodit](https://github.com/gogodit)|Data Structure, Linux, Computer Architecture|
