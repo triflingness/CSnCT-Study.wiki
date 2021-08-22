@@ -1,9 +1,23 @@
-# Team: Sally👾
+# Team: Sally👾 
+### 2기
 |이름|아이디|담당|
 |-|-|:-:|
 |김은지|[@gogodit](https://github.com/gogodit)|Data Structure, Linux, Computer Architecture|
-|김지언|[@rlajiun](https://github.com/rlajiun)|Database, Design Pattern, IT Common Sense|
 |김효빈|[@kimyovin](https://github.com/kimyovin)|Network, OS, Algorithm|
+
+<details>
+<summary>History</summary>
+<div markdown="1">  
+     
+### 1기
+> |이름|아이디|담당|
+> |-|-|:-:|
+> |김은지|[@gogodit](https://github.com/gogodit)|Data Structure, Linux, Computer Architecture|
+> |김지언|[@rlajiun](https://github.com/rlajiun)|Database, Design Pattern, IT Common Sense|
+> |김효빈|[@kimyovin](https://github.com/kimyovin)|Network, OS, Algorithm|
+
+</div>
+</details>
 
 # ✍️스터디 방법
 * 다음 CT 담당자가 문제를 선정하여 전날 자정까지 daily report wiki 작성
