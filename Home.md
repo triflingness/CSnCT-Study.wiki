@@ -46,8 +46,16 @@
 </details>
 
 ***
-
+https://github.com/triflingness/CSnCT-Study/blob/main/Design%20Pattern/Adapter%20Pattern.md
 # 📖오늘의 공부
+
+### 📆2021/09
+
+**1주차**
+|날짜|CT문제|CS주제|
+|-|:-:|:-:|
+|[09-02-THU](09-02-THU)|-|어댑터 패턴, |
+<br/>
 
 ### 📆2021/08
 
