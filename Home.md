@@ -46,7 +46,7 @@
 </details>
 
 ***
-https://github.com/triflingness/CSnCT-Study/blob/main/Design%20Pattern/Adapter%20Pattern.md
+
 # 📖오늘의 공부
 
 ### 📆2021/09
