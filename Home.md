@@ -53,7 +53,7 @@
 **4주차**
 |날짜|CT문제|CS주제|
 |-|:-:|:-:|
-|[09-23-THU](09-23-THU)|-|Template Method Pattern, |
+|[09-23-THU](09-23-THU)|-|Template Method Pattern, Thrashing|
 <br/>
 
 
