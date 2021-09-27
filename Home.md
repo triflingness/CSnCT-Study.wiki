@@ -53,7 +53,7 @@
 **5주차**
 |날짜|CT문제|CS주제|
 |-|:-:|:-:|
-|[09-27-THU](09-27-THU)|-|Command Pattern|
+|[09-27-THU](09-27-THU)|-|Command Pattern, 프리페이징과 교체 범위|
 <br/>
 
 
