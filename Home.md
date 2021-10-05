@@ -52,7 +52,7 @@
 **1주차**
 |날짜|CS주제|
 |-|:-:|
-|[10-05-TUES](10-05-TUES)|Beacon, |
+|[10-05-TUES](10-05-TUES)|Beacon, inetd 데몬|
 |[10-01-FRI](10-01-FRI)|CAPTCHA, i-node와 링크|
 <br/>
 
