@@ -59,7 +59,7 @@
 **2주차**
 |날짜|CS주제|
 |-|:-:|
-|[10-08-FRI](10-08-FRI)|TCP Wrapper|
+|[10-08-FRI](10-08-FRI)|인포데믹스, BCP, TCP Wrapper|
 |[10-05-TUES](10-05-TUES)|Beacon, inetd 데몬|
 <br/>
 
