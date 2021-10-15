@@ -52,8 +52,8 @@
 **3주차**
 |날짜|CS주제|
 |-|:-:|
-|[10-15-FRI](10-15-FRI)|Digital Signage, |
-|[10-12-TUES](10-12-TUES)|ESS, |
+|[10-15-FRI](10-15-FRI)|Digital Signage, 리눅스 로그 관리|
+|[10-12-TUES](10-12-TUES)|ESS, PAM|
 <br/>
 
 **2주차**
