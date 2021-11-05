@@ -59,13 +59,13 @@
 **5주차**
 |날짜|CS주제|
 |-|:-:|
-|[10-26-TUE](10-26-TUE)|BlockChain|
+|[10-26-TUE](10-26-TUE)|Blockchain|
 <br/>
 
 **4주차**
 |날짜|CS주제|
 |-|:-:|
-|[10-18-MON](10-18-MON)|셀마켓&CISO, ARP&RARP|
+|[10-18-MON](10-18-MON)|Cell Market&CISO, ARP&RARP|
 <br/>
 
 **3주차**
