@@ -2,7 +2,7 @@
 ### 2기
 |이름|아이디|담당|
 |-|-|:-:|
-|김은지|[@gogodit](https://github.com/gogodit)|Data Structure, Database, Design Pattern|
+|김은지|[@gogodit](https://github.com/gogodit)|Data Structure, Database, Design Pattern, IT Common Sense|
 |김효빈|[@kimyovin](https://github.com/kimyovin)|Network, OS, Algorithm, IT Common Sense|
 
 <details>
