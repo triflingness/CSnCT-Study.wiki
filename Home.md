@@ -52,7 +52,7 @@
 |-|:-:|
 |[12-16-THE](12-16-THE)||
 |[12-15-WED](12-15-WED)||
-|[12-13-MON](12-13-MON)|Boot Manager, |
+|[12-13-MON](12-13-MON)|Boot Manager, OOP|
 <br/>
 
 **1주차**
