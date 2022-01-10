@@ -52,7 +52,7 @@
 |-|:-:|
 |[01-13-THE](01-13-THE)||
 |[01-12-WED](01-12-WED)|Q&A|
-|[01-10-MON](01-10-MON)|Index(1), TCP handshaking|
+|[01-10-MON](01-10-MON)|Index(1), TCP 3-way & 4-way handshaking|
 <br/>
 
 **1주차**
