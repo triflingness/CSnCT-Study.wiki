@@ -50,7 +50,7 @@
 **2주차**
 |날짜|CS주제|
 |-|:-:|
-|[01-13-THE](01-13-THE)||
+|[01-13-THE](01-13-THE)|Index(2), DNS|
 |[01-12-WED](01-12-WED)|Q&A|
 |[01-10-MON](01-10-MON)|Index(1), TCP 3-way & 4-way handshaking|
 <br/>
