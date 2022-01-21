@@ -50,7 +50,7 @@
 **3주차**
 |날짜|CS주제|
 |-|:-:|
-|[01-21-FRI](01-21-FRI)|DB Deadlock, |
+|[01-21-FRI](01-21-FRI)|DB Deadlock, MVC|
 |[01-19-WED](01-19-WED)|Q&A|
 |[01-18-THE](01-18-THE)|DB LOCK, Generic|
 <br/>
