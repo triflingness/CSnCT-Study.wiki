@@ -59,7 +59,7 @@
 **1주차**
 |날짜|CS주제|
 |-|:-:|
-|[02-03-THU](02-03-THU)|Wrapper Class|
+|[02-03-THU](02-03-THU)|Trigger vs Procedure, Wrapper Class|
 |[02-02-WED](02-02-WED)|Q&A|
 <br/>
 
