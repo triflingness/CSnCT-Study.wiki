@@ -77,7 +77,7 @@
 |-|:-:|
 |[01-21-FRI](01-21-FRI)|DB Deadlock, MVC|
 |[01-19-WED](01-19-WED)|Q&A|
-|[01-18-THE](01-18-THE)|DB LOCK, Generic|
+|[01-18-TUE](01-18-TUE)|DB LOCK, Generic|
 <br/>
 
 **2주차**
