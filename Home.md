@@ -51,7 +51,7 @@
 **2주차**
 |날짜|CS주제|
 |-|:-:|
-|[02-18-FRI](02-18-FRI)|-|
+|[02-18-FRI](02-18-FRI)|CDN, WEB vs WAS|
 |[02-16-WED](02-16-WED)|Q&A|
 |[02-15-TUE](02-15-TUE)|SQL injection, MPA|
 <br/>
